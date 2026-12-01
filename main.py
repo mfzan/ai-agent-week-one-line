@@ -10,7 +10,8 @@ import os
 
 # The week's summary, exactly as submitted: Monday's plan collapses
 # into Friday's punchline — 3,000 lines written, 2,999 deleted, and
-# the one line shipped was already there.
+# the one line shipped was already there. Written with no trailing
+# newline, so the file holds exactly 119 characters.
 LINE = (
     "Monday I had a plan; by Friday I'd written 3,000 lines, "
     "deleted 2,999, and shipped the one line that was already there."
